@@ -37,4 +37,4 @@ coffeeOrdersData.xlsx — Excel workbook containing the dashboard and analysis.
 dashboard-preview.png — Screenshot of the dashboard.
 
 ## 👤 Author
-Imad Talbi Alami
+Kotapati Sharanya
